@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">DateAlert</string>
+    <string name="label_name">商品名</string>
+    <string name="label_date">期限</string>
+    <string name="label_type">種別</string>
+    <string name="best_before">賞味期限</string>
+    <string name="use_by">消費期限</string>
+    <string name="best_before_short">賞味</string>
+    <string name="use_by_short">消費</string>
+    <string name="label_notify">通知時期選択</string>
+    <string name="btn_pick_date">日付を選ぶ</string>
+    <string name="btn_add">追加</string>
+    <string name="msg_input_name">商品名を入力してください</string>
+    <string name="msg_pick_type">賞味期限か消費期限かを選んでください</string>
+    <string name="msg_saved">保存しました</string>
+    <string name="subtitle_fmt">期限: %1$s（あと%2$d日）</string>
+    <!-- 表示: スピナー -->
+    <string-array name="notify_days">
+        <item>通知しない</item>
+        <item>1日前</item>
+        <item>3日前</item>
+        <item>7日前</item>
+    </string-array>
+    <!-- 値: 保存用（実通知はしません） -->
+    <string-array name="notify_days_values">
+        <item>0</item>
+        <item>1</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:padding="16dp"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<!-- 入力エリア -->
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:text="@string/label_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:id="@+id/inputName"
+        android:hint="例: 牛乳"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Space android:layout_width="1dp" android:layout_height="8dp"/>
+
+    <TextView
+        android:text="@string/label_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btnPickDate"
+        android:text="@string/btn_pick_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Space android:layout_width="1dp" android:layout_height="8dp"/>
+
+    <TextView
+        android:text="@string/label_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <RadioGroup
+        android:id="@+id/typeGroup"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/radioBestBefore"
+            android:text="@string/best_before"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/radioUseBy"
+            android:text="@string/use_by"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <Space android:layout_width="1dp" android:layout_height="8dp"/>
+
+    <TextView
+        android:text="@string/label_notify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <Spinner
+        android:id="@+id/spinnerNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Space android:layout_width="1dp" android:layout_height="8dp"/>
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:text="@string/btn_add"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+
+<!-- リスト -->
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/recycler"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"/>
+</LinearLayout>
